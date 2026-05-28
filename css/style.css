@@ -1,0 +1,109 @@
+/* Estilos Globales Cerrada Tartan */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-color: #1a3d1a; /* Fondo de respaldo */
+    position: relative;
+}
+
+/* Fondo ultra-estable que no se quiebra en móviles */
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), 
+                url('../imagenes/fondo.png') center center / cover no-repeat;
+    z-index: -1;
+}
+
+/* Layout Containers */
+.container-main {
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* Typography */
+h1, h2, h3 { color: #1a3d1a; font-weight: 700; }
+.subtitulo { color: #5a7a5a; font-size: 0.9rem; margin-bottom: 1.8rem; }
+.footer-text { margin-top: 1.2rem; font-size: 0.75rem; color: #7a9a7a; }
+
+/* Login Specific */
+.login-card {
+    max-width: 420px;
+    margin: auto;
+    text-align: center;
+}
+.logo { font-size: 3rem; margin-bottom: 0.25rem; }
+
+/* Buttons */
+.btn-tartan {
+    background: #2d7a2d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem;
+    font-weight: 600;
+    transition: background 0.2s, transform 0.1s;
+}
+.btn-tartan:hover { background: #1e5e1e; color: white; }
+.btn-tartan:active { transform: scale(0.98); }
+
+/* Navigation */
+.navbar-tartan {
+    background: rgba(26, 61, 26, 0.95);
+    backdrop-filter: blur(5px);
+    padding: 0.8rem 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Tables and Badges */
+.table thead {
+    background-color: #2d5a2d;
+    color: white;
+}
+.badge-pagado {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 0.4em 0.7em;
+    border-radius: 6px;
+    font-size: 0.85em;
+    display: inline-block;
+}
+.badge-extra {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+    padding: 0.4em 0.7em;
+    border-radius: 6px;
+    font-size: 0.85em;
+    display: inline-block;
+}
+
+/* Responsive Utilities */
+.border-end-custom { border-right: 1px solid #dee2e6; }
+
+@media (max-width: 767.98px) {
+    .border-end-custom { 
+        border-right: none; 
+        border-bottom: 2px solid #dee2e6; 
+        padding-bottom: 2rem; 
+        margin-bottom: 2rem; 
+    }
+    .container-main {
+        padding: 1.25rem;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+        border-radius: 12px;
+    }
+    h2, h3 { font-size: 1.5rem; }
+}
